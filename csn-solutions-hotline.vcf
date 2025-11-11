@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Csn-Solutions Hotline;;;;
+FN:CSN-Solutions Hotline
+ORG:CSN-Solutions GmbH
+TEL;TYPE=WORK,VOICE:+494547899960
+EMAIL;TYPE=WORK:servicedesk@csn-solutions.de
+ADR;TYPE=WORK:;;Kastanienallee 11;Gudow;Schleswig-Holstein;23899;Deutschland
+URL:https://www.csn-solutions.de/
+TITLE:Computerservice, ServiceDesk
+END:VCARD
